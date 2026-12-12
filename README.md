@@ -1,7 +1,7 @@
 # TP Final - Application de réservation de créneaux
 
-Projet réalisé avec Node.js et Express par :
+Projet réalisé par :
 
-**Olivier TANNEUX**
-**Zeineb MALEK**
+- Olivier TANNEUX
+- Zeineb MALEK
 
